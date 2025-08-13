@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+img{
+    width: 100%;
+}
+
+body{
+    padding: 0px 0px;
+    margin: 0px;
+}
+.main-container{
+    display: flex;
+    background-color: darkblue;
+    color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    width: 100%;
+    height: 600px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container .left-section1 a{
+    text-decoration: none;
+}
+.main-cimtainer1{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+    border-bottom: 2px solid grey;
+    margin: 40px 0px;
+}
+.main-cimtainer1 p{
+    margin-bottom: 0;   
+}
+.main-container1 {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container3{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container4{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container5{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container6{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container7{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+.main-container8{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    background-color: darkblue;
+    color: white;
+}
+.main-container8 .left-container8 .number{
+}
+.right-container8 .number{
+    background-color: blue;
+    display: flex;
+    color: white;
+}
+.main-container9{
+    padding: 60px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    align-self: center;
+    padding: 60px;
+}
